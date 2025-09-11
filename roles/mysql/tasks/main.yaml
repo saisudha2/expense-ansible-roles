@@ -21,7 +21,7 @@
   community.mysql.mysql_info:
     login_user: root
     login_password: "{{ mysql_root_password }}"
-    login_host: 172.31.17.147
+    login_host: 172.31.25.110
   register: mysql_info
   ignore_errors: true
 
